@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="R.png">
+    <title>About - SkillCraft</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+            min-height: 100vh;
+        }
+        .hero-bg {
+            position: relative;
+            overflow: hidden;
+            min-height: 60vh;
+        }
+        .hero-bg::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at top left, rgba(251,191,36,0.2), transparent 30%),
+                        radial-gradient(circle at bottom right, rgba(99,102,241,0.15), transparent 25%);
+            pointer-events: none;
+        }
+        .feature-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.08);
+            border-color: rgba(251, 191, 36, 0.3);
+        }
+    </style>
+</head>
+<body class="text-white">
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-slate-950/95 backdrop-blur-xl border-b border-white/10 shadow-2xl">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0">
+                    <a href="SkillCraft.html" class="text-white text-2xl font-black tracking-tight">Skill<span class="text-amber-300">Craft</span></a>
+                </div>
+                <div class="hidden md:flex items-center space-x-2">
+                    <a href="SkillCraft.html" class="text-slate-200 hover:text-white px-4 py-2 rounded-2xl transition duration-200">Home</a>
+                    <a href="About.html" class="text-slate-200 hover:text-white px-4 py-2 rounded-2xl transition duration-200">About</a>
+                    <a href="APP.html" target="_blank" class="text-slate-200 hover:text-white px-4 py-2 rounded-2xl transition duration-200">App</a>
+                    <a href="Resources.html" class="ml-4 inline-flex items-center bg-gradient-to-r from-amber-300 to-orange-400 text-slate-950 font-semibold px-6 py-2 rounded-3xl shadow-xl hover:shadow-2xl transition transform hover:-translate-y-0.5">
+                        Get Started
+                    </a>
+                </div>
+                <button id="mobile-menu-button" class="md:hidden text-slate-100 p-2 rounded-2xl hover:bg-white/10 transition duration-200">
+                    <i id="menu-icon" class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+            <div id="mobile-menu" class="md:hidden bg-slate-900/95 rounded-3xl shadow-2xl mt-3 py-4 px-3 hidden">
+                <div class="space-y-1">
+                    <a href="#" class="block px-5 py-3 text-slate-200 hover:bg-slate-800 rounded-2xl">Home</a>
+                    <a href="About.html" class="block px-5 py-3 text-slate-200 hover:bg-slate-800 rounded-2xl">About</a>
+                    <a href="APP.html" class="block px-5 py-3 text-slate-200 hover:bg-slate-800 rounded-2xl">App</a>
+                    <a href="PDF.html" class="block px-5 py-3 text-slate-200 hover:bg-slate-800 rounded-2xl">PDF</a>
+                    <a href="#" class="block w-full bg-gradient-to-r from-purple-600 to-indigo-700 text-white font-semibold py-3 rounded-3xl text-center shadow-xl hover:shadow-2xl transition">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-bg relative">
+        <div class="absolute inset-0 bg-gradient-to-b from-slate-900/40 via-slate-950/60 to-slate-950"></div>
+        <div class="relative max-w-6xl mx-auto px-4 py-24 sm:py-32 lg:py-36">
+            <div class="text-center">
+                <div class="inline-flex items-center bg-amber-300/20 text-amber-100 px-4 py-2 rounded-full text-sm font-semibold uppercase tracking-wide mb-6">
+                    <i class="fas fa-info-circle mr-2"></i>
+                    About SkillCraft
+                </div>
+                <h1 class="text-5xl sm:text-6xl font-extrabold tracking-tight text-white mb-6">
+                    Empowering <span class="bg-gradient-to-r from-amber-300 to-orange-400 bg-clip-text text-transparent">Vocational Learning</span>
+                </h1>
+                <p class="text-xl text-slate-300 max-w-3xl mx-auto leading-relaxed">
+                    SkillCraft is a simple video library for vocational training. We believe that learning a trade should be accessible to everyone - no paywalls, no complicated logins, no distractions. Just practical, step-by-step videos you can watch anytime, anywhere.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="py-20 bg-slate-950">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-white mb-6">Our Mission</h2>
+                <p class="text-xl text-slate-300 max-w-3xl mx-auto">
+                    Learn trade skills. For free. No sign-up required.
+                </p>
+            </div>
+
+            <div class="bg-white/10 backdrop-blur-lg rounded-3xl p-8 md:p-12 shadow-2xl border border-white/20">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h3 class="text-3xl font-bold text-amber-300 mb-6">Why We Built This</h3>
+                        <p class="text-gray-100 leading-relaxed mb-6">
+                            We noticed that good vocational training was either too expensive or required jumping through hoops to access. So we created SkillCraft - a straightforward place where anyone can learn real trade skills without barriers.
+                        </p>
+                        <p class="text-gray-100 leading-relaxed">
+                            Whether you're starting a new career, improving your skills, or just love working with your hands, SkillCraft is here for you.
+                        </p>
+                    </div>
+                    <div class="text-center">
+                        <div class="bg-gradient-to-r from-amber-400 to-orange-500 w-32 h-32 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i class="fas fa-tools text-white text-5xl"></i>
+                        </div>
+                        <p class="text-slate-300 italic">"Learning should be as simple as watching a video"</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20 bg-slate-900">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-white mb-6">What We Offer</h2>
+                <p class="text-xl text-slate-300">Everything you need to start your vocational journey</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="feature-card rounded-2xl p-6 text-center">
+                    <div class="bg-gradient-to-r from-blue-500 to-cyan-500 w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-video text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Free step by step process</h3>
+                    <p class="text-slate-300">In electrical, plumbing, carpentry, welding, and more</p>
+                </div>
+
+                <div class="feature-card rounded-2xl p-6 text-center">
+                    <div class="bg-gradient-to-r from-green-500 to-emerald-500 w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-unlock text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">No Account Needed</h3>
+                    <p class="text-slate-300">Click and watch instantly, no barriers</p>
+                </div>
+
+                <div class="feature-card rounded-2xl p-6 text-center">
+                    <div class="bg-gradient-to-r from-purple-500 to-violet-500 w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-mobile-alt text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Works on Any Device</h3>
+                    <p class="text-slate-300">Phone, tablet, or computer - watch anywhere</p>
+                </div>
+
+                <div class="feature-card rounded-2xl p-6 text-center">
+                    <div class="bg-gradient-to-r from-red-500 to-pink-500 w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-plus text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Regularly Updated</h3>
+                    <p class="text-slate-300">New videos added regularly to expand your skills</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-amber-400 via-orange-400 to-red-500">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <div class="mb-8">
+                <a href="Resources.html" class="inline-block group">
+                    <div class="bg-gradient-to-r from-amber-300 via-orange-400 to-red-500 p-1 rounded-3xl shadow-2xl group-hover:shadow-3xl transition-all duration-300 transform group-hover:scale-105">
+                        <div class="bg-slate-900 rounded-3xl p-6">
+                            <div class="flex items-center justify-center mb-4">
+                                <div class="bg-gradient-to-r from-amber-300 to-orange-400 w-20 h-20 rounded-2xl flex items-center justify-center mr-4 shadow-lg">
+                                    <i class="fas fa-sun text-slate-900 text-4xl"></i>
+                                </div>
+                                <div class="text-left">
+                                    <h3 class="text-2xl font-bold text-white">Skill<span class="text-amber-300">Craft</span></h3>
+                                    <p class="text-slate-300 text-sm">Solar & Vocational Training</p>
+                                </div>
+                            </div>
+                            <p class="text-amber-200 font-semibold">Click to Get Started →</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <h2 class="text-4xl font-bold text-white mb-6">Ready to Start Learning?</h2>
+            <p class="text-xl text-white/90 mb-8">start learning. No sign-up, no hassle.</p>
+            <a href="SkillCraft.html" class="inline-flex items-center bg-slate-900 hover:bg-slate-800 text-white font-bold py-4 px-8 rounded-2xl shadow-2xl hover:shadow-3xl transition transform hover:scale-105">
+                <i class="fas fa-play mr-3"></i>
+            </a>
+        </div>
+    </section>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            if (mobileMenu.classList.contains('hidden')) {
+                menuIcon.classList.remove('fa-times');
+                menuIcon.classList.add('fa-bars');
+            } else {
+                menuIcon.classList.remove('fa-bars');
+                menuIcon.classList.add('fa-times');
+            }
+        });
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!mobileMenuButton.contains(e.target) && !mobileMenu.contains(e.target)) {
+                mobileMenu.classList.add('hidden');
+                menuIcon.classList.remove('fa-times');
+                menuIcon.classList.add('fa-bars');
+            }
+        });
+    </script>
+</body>
+</html>
